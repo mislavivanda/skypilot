@@ -1,0 +1,33 @@
+sky/provision/daytona/instance.py
+  s_deea7571231923::t_05c03abbdb0a98 206-207
+sky/provision/daytona/utils.py
+  s_deea7571231923::t_c0c33d1ca2cd24 418-422
+sky/provision/provisioner.py
+  s_deea7571231923::t_a8d895211ea345 600,603
+sky/sky_logging.py
+  s_deea7571231923::t_c709e7a2e52392 9,33-37,44-63,65-68,81
+sky/utils/debug_dump_helpers.py
+  s_deea7571231923::t_606e206bab2b6b 41-43,134-138,151
+tests/unit_tests/test_daytona.py
+  s_deea7571231923::t_ed9cb1dc4a7403 3,5,7-8,10,19,25-26,29,670-675,711-718,748-814
+tests/unit_tests/test_sky/test_sky_logging.py
+  s_deea7571231923::t_3762cbfdb32d2c 125-159
+tests/unit_tests/test_sky/utils/test_debug_utils.py
+  s_deea7571231923::t_8b3d659d9e7f6b 2472-2480
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2495719f858671f68c7e2f88f5f2e27b9028be07",
+  "prompts": {},
+  "sessions": {
+    "s_deea7571231923": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d32ed7bb8ffeotBDpA6o2DUgfV",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
