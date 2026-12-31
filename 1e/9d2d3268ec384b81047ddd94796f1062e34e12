@@ -1,0 +1,23 @@
+sky/provision/daytona/instance.py
+  s_deea7571231923::t_b503149c71d7fd 77-84
+sky/provision/daytona/utils.py
+  s_deea7571231923::t_55efc358c1a0a1 56-59,65-69,121-122,202-205,226-228,233-240,354-355,368-386,388-391,393-400
+tests/unit_tests/test_daytona.py
+  s_deea7571231923::t_18e7dc30cbb4ca 114-122,374,379,401-424,552-651
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1e9d2d3268ec384b81047ddd94796f1062e34e12",
+  "prompts": {},
+  "sessions": {
+    "s_deea7571231923": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d32ed7bb8ffeotBDpA6o2DUgfV",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
